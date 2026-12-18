@@ -1,0 +1,6 @@
+{
+  "name": "SEO Smart Crawler",
+  "description": "Modular SEO Smart Crawler dashboard with a plug-and-play Chat with AI slide-in drawer, live context-aware table control, 3-mode voice assistant, multi-language support (Roman Urdu, Urdu, Hindi, English), Notepad .txt export, and multi-provider LLM support (Gemini, OpenRouter, OpenAI, Ollama).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
